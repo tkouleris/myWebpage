@@ -1,5 +1,17 @@
 [
     {
+        "url": "https://tkouleris.eu/blog/linux-game-compatibility-checker",
+        "category": "misc",
+        "title": "Linux Game Compatibility Checker",
+        "image": "https://tkouleris.eu/img/blog/misc/linux-game-compatibility-checker.webp",
+        "date": "6 Dec. 2026",
+        "content": "<p style=\"text-align: justify;\">Whenever I want to see if a game will actually run well on my Linux setup, I usually end up bouncing between ProtonDB, anti-cheat trackers, and manual spec checks. I missed having a quick, straightforward tool like Can You Run It built specifically for Linux, so I made one.</p><p style=\"text-align: justify;\">Repo: <a href=\"https://github.com/tkouleris/linux-game-compatibility-checker\" target=\"_blank\">https://github.com/tkouleris/linux-game-compatibility-checker</a></p><p style=\"text-align: justify;\">Full disclaimer: I don't know Rust, and I don't know Linux systems programming. The entire thing was 100% vibe-coded with Claude Code through prompting, trial-and-error, and testing until it worked. Expect rough edges and non-idiomatic code.</p><p style=\"text-align: justify;\">That said, it's open for anyone to use, test across different distros/hardware, fork, and tear apart. If you actually know Rust or Linux internals and want to fix my mess or improve it, PRs and feedback are very welcome!</p>",
+        "page": "linux-game-compatibility-checker",
+        "description": "I built a Can You Run It style tool for Linux that checks if a game will run well on my setup. It was fully vibe-coded in Rust with Claude Code, so forks, distro testing, PRs and feedback are welcome.",
+        "keywords": "linux gaming, game compatibility, can you run it, protondb, anti-cheat, rust, claude code, vibe coding, open source, system requirements, proton",
+        "year": 2026
+    },
+    {
         "url": "https://tkouleris.eu/blog/is-ai-making-us-less-intelligent",
         "category": "opinion",
         "title": "Is AI Making Us Less Intelligent?",
