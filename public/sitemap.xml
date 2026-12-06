@@ -23,7 +23,12 @@
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>hhttps://tkouleris.eu/blog/is-ai-making-us-less-intelligent</loc>
+        <loc>https://tkouleris.eu/blog/linux-game-compatibility-checker</loc>
+        <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+        <priority>0.80</priority>
+    </url>
+    <url>
+        <loc>https://tkouleris.eu/blog/is-ai-making-us-less-intelligent</loc>
         <lastmod>2026-11-22T00:00:00+00:00</lastmod>
         <priority>0.80</priority>
     </url>
@@ -529,7 +534,7 @@
     </url>
     <url>
         <loc>https://tkouleris.eu/tag/misc</loc>
-        <lastmod>2026-11-15T00:00:00+00:00</lastmod>
+        <lastmod>2026-12-06T00:00:00+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
