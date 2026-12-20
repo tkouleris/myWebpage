@@ -23,6 +23,11 @@
         <priority>0.80</priority>
     </url>
     <url>
+        <loc>https://tkouleris.eu/blog/ai-and-the-future-of-economics</loc>
+        <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+        <priority>0.80</priority>
+    </url>
+    <url>
         <loc>https://tkouleris.eu/blog/linux-game-compatibility-checker</loc>
         <lastmod>2026-12-06T00:00:00+00:00</lastmod>
         <priority>0.80</priority>
@@ -594,7 +599,7 @@
     </url>
     <url>
         <loc>https://tkouleris.eu/tag/opinion</loc>
-        <lastmod>2026-11-22T00:00:00+00:00</lastmod>
+        <lastmod>2026-12-20T00:00:00+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
