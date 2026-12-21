@@ -26,6 +26,11 @@ class V3Controller extends Controller
         return view('v3.projects');
     }
 
+    public function kivotos()
+    {
+        return view('v3.kivotos');
+    }
+
 
     public function blog()
     {

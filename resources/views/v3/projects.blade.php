@@ -13,6 +13,19 @@
 <main>
 
     <div class="portfolio-grid">
+        <div class="portfolio-card" id="kivotos">
+            <div class="portfolio-card-body">
+                <div class="portfolio-icon"><img src="{{asset('img/portfolio/kivotos.svg')}}" alt="Kivotos"></div>
+                <div class="portfolio-text">
+                    <h3>Kivotos</h3>
+                    <p>An ark for your retro games: a lightweight Linux emulator frontend built with Tauri 2, Vue 3 and Rust.</p>
+                </div>
+            </div>
+            <div class="portfolio-card-footer">
+                <a href="https://github.com/tkouleris/kivotos" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                <a href="{{route('demo.main.kivotos')}}"><i class="fas fa-info-circle"></i> More</a>
+            </div>
+        </div>
                 <div class="portfolio-card" id="Notifier">
             <div class="portfolio-card-body">
                 <div class="portfolio-icon"><img src="{{asset('img/portfolio/notifier.jpg')}}" alt="Notifier"></div>
