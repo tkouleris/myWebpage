@@ -18,6 +18,7 @@ Route::get('/about', [\App\Http\Controllers\V3Controller::class,'about'])->name(
 Route::get('/resume', [\App\Http\Controllers\V3Controller::class,'resume'])->name('demo.main.resume');
 Route::get('/projects', [\App\Http\Controllers\V3Controller::class,'projects'])->name('demo.main.projects');
 Route::get('/kivotos', [\App\Http\Controllers\V3Controller::class,'kivotos'])->name('demo.main.kivotos');
+Route::get('/kivotos/download/deb', [\App\Http\Controllers\V3Controller::class,'kivotosDownloadDeb'])->name('demo.kivotos.download.deb');
 Route::get('/blog', [\App\Http\Controllers\V3Controller::class,'blog'])->name('demo.main.blog');
 Route::get('/blog/{page}', [\App\Http\Controllers\V3Controller::class,'post'])->name('demo.blog.page');
 Route::get('/tag/{tag}', [\App\Http\Controllers\V3Controller::class,'tag'])->name('demo.blog.tag');

@@ -83,6 +83,7 @@
     </div>
 
     <div class="kivotos-links">
+        <a class="btn" href="{{route('demo.kivotos.download.deb')}}"><i class="fas fa-download"></i> Download .deb</a>
         <a class="btn" href="https://github.com/tkouleris/kivotos" target="_blank"><i class="fab fa-github"></i> View on GitHub</a>
     </div>
 
@@ -121,7 +122,16 @@
         </div>
     </div>
 
-    <h2>Getting started</h2>
+    <h2 id="download">Download</h2>
+    <div class="info-block">
+        <h4><i class="fab fa-ubuntu"></i> Debian / Ubuntu package</h4>
+        <p>Version 0.1.0 for 64-bit (amd64) Debian, Ubuntu and their derivatives. About 4 MB.</p>
+        <a class="btn" href="{{route('demo.kivotos.download.deb')}}" style="margin-top: 0;"><i class="fas fa-download"></i> Kivotos_0.1.0_amd64.deb</a>
+        <p>Install it with apt, which also pulls in its dependencies (WebKitGTK 4.1, GTK 3, libudev):</p>
+        <pre><code>sudo apt install ./Kivotos_0.1.0_amd64.deb</code></pre>
+    </div>
+
+    <h2>Build from source</h2>
     <div class="info-block">
         <h4><i class="fab fa-linux"></i> Requirements</h4>
         <p>Ubuntu or another Linux distribution with WebKitGTK 4.1. To build it you also need Node.js, Rust and the

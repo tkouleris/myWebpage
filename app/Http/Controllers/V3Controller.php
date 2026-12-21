@@ -31,6 +31,18 @@ class V3Controller extends Controller
         return view('v3.kivotos');
     }
 
+    public function kivotosDownloadDeb()
+    {
+        $file = storage_path('files/Kivotos_0.1.0_amd64.deb');
+        if (!is_file($file)) {
+            abort(404);
+        }
+
+        return response()->download($file, 'Kivotos_0.1.0_amd64.deb', [
+            'Content-Type' => 'application/vnd.debian.binary-package',
+        ]);
+    }
+
 
     public function blog()
     {
