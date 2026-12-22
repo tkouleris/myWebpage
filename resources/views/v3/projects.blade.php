@@ -13,6 +13,19 @@
 <main>
 
     <div class="portfolio-grid">
+        <div class="portfolio-card" id="linuxgcc">
+            <div class="portfolio-card-body">
+                <div class="portfolio-icon"><img src="{{asset('img/portfolio/linuxgcc.svg')}}" alt="Linux Game Compatibility Checker"></div>
+                <div class="portfolio-text">
+                    <h3>Linux Game Compatibility Checker</h3>
+                    <p>Can this game run on my Linux system? A local hardware and graphics-stack scan, combined with Proton, ProtonDB and anti-cheat evidence. Built with Tauri 2, React and Rust.</p>
+                </div>
+            </div>
+            <div class="portfolio-card-footer">
+                <a href="https://github.com/tkouleris/linux-game-compatibility-checker" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                <a href="{{route('demo.main.linuxgcc')}}"><i class="fas fa-info-circle"></i> More</a>
+            </div>
+        </div>
         <div class="portfolio-card" id="kivotos">
             <div class="portfolio-card-body">
                 <div class="portfolio-icon"><img src="{{asset('img/portfolio/kivotos.svg')}}" alt="Kivotos"></div>

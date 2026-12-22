@@ -31,6 +31,11 @@ class V3Controller extends Controller
         return view('v3.kivotos');
     }
 
+    public function linuxGameCompatibilityChecker()
+    {
+        return view('v3.linux-game-compatibility-checker');
+    }
+
     public function kivotosDownloadDeb()
     {
         $file = storage_path('files/Kivotos_0.1.0_amd64.deb');
