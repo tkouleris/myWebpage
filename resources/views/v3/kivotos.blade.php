@@ -58,7 +58,7 @@
         .info-block code {
             font-family: Consolas, 'Courier New', monospace;
         }
-        .info-block a {
+        .info-block a:not(.btn) {
             color: var(--accent);
         }
     </style>
